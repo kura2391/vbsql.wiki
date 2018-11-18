@@ -12,7 +12,7 @@ Dim dt as DataTable = sel.execute()
 * select文の結果はDataTableとして返されます。
 * select関数では、欲しい列名を配列で入力します。例) {"number","date"}
   * 名前替えをする際はそのように記入します。例){"number as n"}
-* join,groupby,where句は、execute()をする前に記入します。順不同です。
+* ほかの句は、execute()をする前に記入します。順不同です。
 
 
 ## where句
