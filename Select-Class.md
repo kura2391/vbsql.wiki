@@ -41,7 +41,7 @@ Dim sel As New Vbsql.Select(conn)
 
 sel.from("test")
 sel.select({"*"}) 
-select.join("test2", "test.id = test2.test_id",Vbsql.Jointype.INNER)
+sel.join("test2", "test.id = test2.test_id",Vbsql.Jointype.INNER)
 
 Dim dt as DataTable = sel.execute() 
 ```
