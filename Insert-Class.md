@@ -1,9 +1,10 @@
 ## 簡単な例
-INSERT INTO test(text) VALUES('insert test')
+
 ```vb
 'conn ... VbSql.Connection クラス
 Dim ins As New Vbsql.Insert(conn)
 
+'INSERT INTO test(text) VALUES('insert test')
 ins.into("test")
 ins.value("text","insert test")
 insert.execute()
@@ -75,3 +76,16 @@ insert.execute()
 * NULLを入れたい場合、DBNull.Valueを入れてください
 
 ## SELECT SCOPE_IDENTITY()
+lastInsertId()とも言われます
+
+```vb
+'conn ... VbSql.Connection クラス
+Dim ins As New Vbsql.Insert(conn)
+
+'INSERT INTO test(text) VALUES('insert test');SELECT SCOPE_IDENTITY();
+ins.into("test")
+ins.value("text","insert test")
+ins.lastInsertId()
+Dim id as integer = insert.execute()
+```
+* lastInsertId()を入れることで、insertした行の、自動採番の値が返ってきます。 
