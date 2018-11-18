@@ -1,5 +1,3 @@
-# Selectクラス
-
 ## 簡単な例
 SELECT * FROM test
 ```vb
