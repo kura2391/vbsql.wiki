@@ -1,9 +1,9 @@
 ## 簡単な例
-SELECT * FROM test
 ```vb
 'conn ... VbSql.Connection クラス
 Dim sel As New Vbsql.Select(conn)
 
+'SELECT * FROM test
 sel.from("test")
 sel.select({"*"}) 
 
@@ -17,11 +17,11 @@ Dim dt as DataTable = sel.execute()
 
 ## where句
 
-SELECT * FROM test WHERE id=9 AND date > '2018-10-10' 
 ```vb
 'conn ... VbSql.Connection クラス
 Dim sel As New Vbsql.Select(conn)
 
+'SELECT * FROM test WHERE id=9 AND date > '2018-10-10' 
 sel.from("test")
 sel.select({"*"}) 
 sel.where("id= ? AND date > ?",{9,"2018-10-10"})
@@ -32,11 +32,11 @@ Dim dt as DataTable = sel.execute()
 
 ## join句
 
-SELECT * FROM test LEFT JOIN test2 ON test.id = test2.test_id
 ```vb
 'conn ... VbSql.Connection クラス
 Dim sel As New Vbsql.Select(conn)
 
+'SELECT * FROM test LEFT JOIN test2 ON test.id = test2.test_id
 sel.from("test")
 sel.select({"*"}) 
 sel.join("test2", "test.id = test2.test_id",Vbsql.Jointype.INNER)
@@ -48,11 +48,11 @@ Dim dt as DataTable = sel.execute()
 
 ## group by句
 
-SELECT sum(number) FROM test GROUP BY date
 ```vb
 'conn ... VbSql.Connection クラス
 Dim select As New vbsql.Select(conn)
 
+'SELECT sum(number) FROM test GROUP BY date
 sel.from("test")
 sel.select({"sum(number)"}) 
 sel.groupBy("date")
@@ -63,11 +63,11 @@ Dim dt as DataTable = sel.execute()
 
 ## order by句
 
-SELECT * FROM test ORDER BY date asc
 ```vb
 'conn ... VbSql.Connection クラス
 Dim select As New vbsql.Select(conn)
 
+'SELECT * FROM test ORDER BY date asc
 sel.from("test")
 sel.select({"*"}) 
 sel.orderBy("date asc")
