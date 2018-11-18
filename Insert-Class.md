@@ -15,6 +15,7 @@ insert.execute()
 
 ## value(values)句
 value句は3通りの書き方があります。
+### その1
 ```vb
 'conn ... VbSql.Connection クラス
 Dim ins As New Vbsql.Insert(conn)
@@ -27,6 +28,7 @@ insert.execute()
 ```
 * 第一引数に列名、第二引数にその値を入れます。
 
+### その2
 ```vb
 'conn ... VbSql.Connection クラス
 Dim ins As New Vbsql.Insert(conn)
@@ -42,6 +44,7 @@ insert.execute()
 * Hashtableを作成し、要素名とその中身を、列名とその内容に対応させます。
 * NULLを入れたい場合、DBNull.Valueを入れます。
 
+### その3
 ```vb
 'conn ... VbSql.Connection クラス
 Dim ins As New Vbsql.Insert(conn)
@@ -67,7 +70,8 @@ ins.values(dt)
 insert.execute()
 ```
 * 複数行を同時にInsertしたい場合に有効です。
+* 「values」です。「s」を忘れないでください
 * DataTableにデータを入力していきます。
 * NULLを入れたい場合、DBNull.Valueを入れてください
 
-## 
+## SELECT SCOPE_IDENTITY()
