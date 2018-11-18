@@ -26,3 +26,13 @@ Select,Insert,Update,Deleteクラスについて
 * 宣言時にConnectionクラスを必要とします。
 * 各クラス内の関数はすべてつなげて実行できます。
   * 例はDeleteクラスの説明をご覧ください。
+
+
+# 各関数の使い方
+* [Connection Class](https://github.com/kura2391/vbsql/wiki/Connection-Class)
+  * 他のクラスで必要となるクラスです
+
+* [Select Class](https://github.com/kura2391/vbsql/wiki/Select-Class)
+* [Insert Class](https://github.com/kura2391/vbsql/wiki/Insert-Class)
+* [Update Class](https://github.com/kura2391/vbsql/wiki/Update-Class)
+* [Delete Class](https://github.com/kura2391/vbsql/wiki/Delete-Class)
