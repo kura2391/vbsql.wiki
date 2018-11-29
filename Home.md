@@ -24,6 +24,7 @@ SqlServerへのsql文の実行を
 # 全体の説明
 Select,Insert,Update,Deleteクラスについて
 * 宣言時にConnectionクラスを必要とします。
+* Connectionクラスだけで、各クラスの実行ができますが、クラスを呼び出すこともできます。
 * 各クラス内の関数はすべてつなげて実行できます。
   * 例はDeleteクラスの説明をご覧ください。
 
