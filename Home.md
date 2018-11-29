@@ -29,7 +29,7 @@ Select,Insert,Update,Deleteクラスについて
   * 例はDeleteクラスの説明をご覧ください。
 
 
-# 各関数の使い方(v0.6.0)
+# 各関数の使い方(v0.7.0)
 * [Connection Class](https://github.com/kura2391/vbsql/wiki/Connection-Class)
   * 他のクラスで必要となるクラスです
 
