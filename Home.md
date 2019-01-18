@@ -38,5 +38,5 @@ Select,Insert,Update,Deleteクラスについて
 * [Update Class](https://github.com/kura2391/vbsql/wiki/Update-Class)
 * [Delete Class](https://github.com/kura2391/vbsql/wiki/Delete-Class)
 
-* [Transaction] (https://github.com/kura2391/vbsql/wiki/Transaction)
+* [Transaction](https://github.com/kura2391/vbsql/wiki/Transaction)
   * トランザクションを実行するときの例です
