@@ -29,11 +29,14 @@ Select,Insert,Update,Deleteクラスについて
   * 例はDeleteクラスの説明をご覧ください。
 
 
-# 各関数の使い方(v0.7.0)
+# 各関数の使い方(v0.8.0)
 * [Connection Class](https://github.com/kura2391/vbsql/wiki/Connection-Class)
-  * 他のクラスで必要となるクラスです
+  * 他のクラスで必要となるクラス。とりあえずこれを読むとよい
 
 * [Select Class](https://github.com/kura2391/vbsql/wiki/Select-Class)
 * [Insert Class](https://github.com/kura2391/vbsql/wiki/Insert-Class)
 * [Update Class](https://github.com/kura2391/vbsql/wiki/Update-Class)
 * [Delete Class](https://github.com/kura2391/vbsql/wiki/Delete-Class)
+
+* [Transaction] (https://github.com/kura2391/vbsql/wiki/Transaction)
+  * トランザクションを実行するときの例です
