@@ -12,7 +12,7 @@ SqlServerへのsql文の実行を
 2通りあります
 
 その1
-* vbsql/bin/release内のVbsql.dllファイルをダウンロードします。
+* [vbsql/bin/release](https://github.com/kura2391/vbsql/tree/master/vbsql/bin/Release)内のVbsql.dllファイルをダウンロードします。
 * インストールしたいプロジェクトの参照に、ダウンロードしたファイルを追加します。
 
 その2
